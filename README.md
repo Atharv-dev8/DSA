@@ -148,7 +148,7 @@
 | 70 | [Non-decreasing Array](https://leetcode.com/problems/non-decreasing-array/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/665-non-decreasing-array/non-decreasing-array.java) |
 | 71 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/678-valid-parenthesis-string/valid-parenthesis-string.java) |
 | 72 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/7-reverse-integer/reverse-integer.java) |
-| 73 | [Self Dividing Numbers](https://leetcode.com/problems/self-dividing-numbers/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/728-self-dividing-numbers) |
+| 73 | [Self Dividing Numbers](https://leetcode.com/problems/self-dividing-numbers/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/728-self-dividing-numbers/self-dividing-numbers.java) |
 | 74 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/742-to-lower-case/to-lower-case.java) |
 | 75 | [Largest Number At Least Twice of Others](https://leetcode.com/problems/largest-number-at-least-twice-of-others/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/748-largest-number-at-least-twice-of-others/largest-number-at-least-twice-of-others.c) |
 | 76 | [Image Overlap](https://leetcode.com/problems/image-overlap/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/864-image-overlap/image-overlap.java) |
