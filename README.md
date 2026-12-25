@@ -25,19 +25,19 @@
       <td><code>█░░░░░░░░░░░░░░░░░</code> <b>4.8%</b></td>
       <td rowspan="3" align="center" valign="middle">
         <a href="#-topic-summary">
-          <img src=".github/assets/total_solved_110.svg" alt="Total Solved: 110 Problems" width="165" />
+          <img src=".github/assets/total_solved_111.svg" alt="Total Solved: 111 Problems" width="165" />
         </a>
       </td>
     </tr>
     <tr>
       <td><b>🌟 Outside Sheet Problems</b></td>
-      <td align="center"><code>92</code></td>
+      <td align="center"><code>93</code></td>
       <td align="center">-</td>
       <td><code>██████████████████</code> <b>Tracked</b></td>
     </tr>
     <tr>
       <td><b>🔥 Total Solved in Repo</b></td>
-      <td align="center"><code>110</code></td>
+      <td align="center"><code>111</code></td>
       <td align="center">-</td>
       <td><b>All Platforms</b></td>
     </tr>
@@ -70,9 +70,9 @@
 ---
 
 <details>
-<summary><h2 style="display:inline" id="outside-sheet-problems">🌟 Outside Sheet Problems (92 Extra Solved)</h2></summary>
+<summary><h2 style="display:inline" id="outside-sheet-problems">🌟 Outside Sheet Problems (93 Extra Solved)</h2></summary>
 
-> Additional `92` problems solved on LeetCode / GFG outside the Apna College sheet.
+> Additional `93` problems solved on LeetCode / GFG outside the Apna College sheet.
 
 | # | Problem | Platform | Difficulty | Solution |
 | :---: | :--- | :---: | :---: | :---: |
@@ -87,87 +87,88 @@
 | 9 | [Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/1444-number-of-steps-to-reduce-a-number-to-zero/number-of-steps-to-reduce-a-number-to-zero.java) |
 | 10 | [Check If N and Its Double Exist](https://leetcode.com/problems/check-if-n-and-its-double-exist/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/1468-check-if-n-and-its-double-exist) |
 | 11 | [Circle and Rectangle Overlapping](https://leetcode.com/problems/circle-and-rectangle-overlapping/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/1501-circle-and-rectangle-overlapping/circle-and-rectangle-overlapping.java) |
-| 12 | [Find Two Non-overlapping Sub-arrays Each With Target Sum](https://leetcode.com/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum/find-two-non-overlapping-sub-arrays-each-with-target-sum.java) |
-| 13 | [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/1580-shuffle-the-array/shuffle-the-array.java) |
-| 14 | [The kth Factor of n](https://leetcode.com/problems/the-kth-factor-of-n/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/1585-the-kth-factor-of-n/the-kth-factor-of-n.java) |
-| 15 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/1603-running-sum-of-1d-array/running-sum-of-1d-array.java) |
-| 16 | [Count Odd Numbers in an Interval Range](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/1630-count-odd-numbers-in-an-interval-range/count-odd-numbers-in-an-interval-range.java) |
-| 17 | [Maximum Number of Non-Overlapping Substrings](https://leetcode.com/problems/maximum-number-of-non-overlapping-substrings/) | `LeetCode` | `Hard` | [LeetCode](Leetcode/1644-maximum-number-of-non-overlapping-substrings/maximum-number-of-non-overlapping-substrings.java) |
-| 18 | [Minimum Insertions to Balance a Parentheses String](https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/1648-minimum-insertions-to-balance-a-parentheses-string/minimum-insertions-to-balance-a-parentheses-string.java) |
-| 19 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/167-two-sum-ii-input-array-is-sorted/two-sum-ii-input-array-is-sorted.java) |
-| 20 | [Number of Sets of K Non-Overlapping Line Segments](https://leetcode.com/problems/number-of-sets-of-k-non-overlapping-line-segments/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/1725-number-of-sets-of-k-non-overlapping-line-segments/number-of-sets-of-k-non-overlapping-line-segments.java) |
-| 21 | [Maximum Nesting Depth of the Parentheses](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/1737-maximum-nesting-depth-of-the-parentheses/maximum-nesting-depth-of-the-parentheses.java) |
-| 22 | [Minimum Operations to Reduce X to Zero](https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/1776-minimum-operations-to-reduce-x-to-zero/minimum-operations-to-reduce-x-to-zero.java) |
-| 23 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/1791-richest-customer-wealth/richest-customer-wealth.java) |
-| 24 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/189-rotate-array/rotate-array.java) |
-| 25 | [Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/2048-build-array-from-permutation/build-array-from-permutation.java) |
-| 26 | [Three Divisors](https://leetcode.com/problems/three-divisors/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/2083-three-divisors/three-divisors.java) |
-| 27 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/209-minimum-size-subarray-sum/minimum-size-subarray-sum.java) |
-| 28 | [Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/2137-final-value-of-variable-after-performing-operations/final-value-of-variable-after-performing-operations.java) |
-| 29 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/22-generate-parentheses/generate-parentheses.java) |
-| 30 | [Power of Two](https://leetcode.com/problems/power-of-two/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/231-power-of-two/power-of-two.c) |
-| 31 | [Count Nodes Equal to Average of Subtree](https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/2347-count-nodes-equal-to-average-of-subtree/count-nodes-equal-to-average-of-subtree.java) |
-| 32 | [Check if There Is a Valid Parentheses String Path](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/) | `LeetCode` | `Hard` | [LeetCode](Leetcode/2349-check-if-there-is-a-valid-parentheses-string-path/check-if-there-is-a-valid-parentheses-string-path.java) |
-| 33 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/2383-add-two-integers/add-two-integers.java) |
-| 34 | [Strictly Palindromic Number](https://leetcode.com/problems/strictly-palindromic-number/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/2481-strictly-palindromic-number/strictly-palindromic-number.java) |
-| 35 | [Add Digits](https://leetcode.com/problems/add-digits/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/258-add-digits/add-digits.java) |
-| 36 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.java) |
-| 37 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/2608-count-the-digits-that-divide-a-number/count-the-digits-that-divide-a-number.java) |
-| 38 | [Missing Number](https://leetcode.com/problems/missing-number/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/268-missing-number/missing-number.java) |
-| 39 | [Remove Element](https://leetcode.com/problems/remove-element/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/27-remove-element/remove-element.java) |
-| 40 | [Find the Maximum Achievable Number](https://leetcode.com/problems/find-the-maximum-achievable-number/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/2812-find-the-maximum-achievable-number/find-the-maximum-achievable-number.java) |
-| 41 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/283-move-zeroes/move-zeroes.java) |
-| 42 | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/29-divide-two-integers/divide-two-integers.java) |
-| 43 | [Word Pattern](https://leetcode.com/problems/word-pattern/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/290-word-pattern/word-pattern.java) |
-| 44 | [Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | `LeetCode` | `Hard` | [LeetCode](Leetcode/32-longest-valid-parentheses/longest-valid-parentheses.java) |
-| 45 | [Type of Triangle](https://leetcode.com/problems/type-of-triangle/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/3321-type-of-triangle/type-of-triangle.java) |
-| 46 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/34-find-first-and-last-position-of-element-in-sorted-array/find-first-and-last-position-of-element-in-sorted-array.java) |
-| 47 | [Reverse String](https://leetcode.com/problems/reverse-string/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/344-reverse-string/reverse-string.java) |
-| 48 | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/345-reverse-vowels-of-a-string/reverse-vowels-of-a-string.java) |
-| 49 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/349-intersection-of-two-arrays/intersection-of-two-arrays.java) |
-| 50 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/35-search-insert-position/search-insert-position.java) |
-| 51 | [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/350-intersection-of-two-arrays-ii/intersection-of-two-arrays-ii.java) |
-| 52 | [Maximum Score of Non-overlapping Intervals](https://leetcode.com/problems/maximum-score-of-non-overlapping-intervals/) | `LeetCode` | `Hard` | [LeetCode](Leetcode/3562-maximum-score-of-non-overlapping-intervals/maximum-score-of-non-overlapping-intervals.java) |
-| 53 | [Unique 3-Digit Even Numbers](https://leetcode.com/problems/unique-3-digit-even-numbers/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/3799-unique-3-digit-even-numbers/unique-3-digit-even-numbers.java) |
-| 54 | [Reverse Degree of a String](https://leetcode.com/problems/reverse-degree-of-a-string/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/3811-reverse-degree-of-a-string/reverse-degree-of-a-string.java) |
-| 55 | [Ransom Note](https://leetcode.com/problems/ransom-note/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/383-ransom-note/ransom-note.java) |
-| 56 | [Find X Value of Array I](https://leetcode.com/problems/find-x-value-of-array-i/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/3831-find-x-value-of-array-i/find-x-value-of-array-i.java) |
-| 57 | [Find X Value of Array II](https://leetcode.com/problems/find-x-value-of-array-ii/) | `LeetCode` | `Hard` | [LeetCode](Leetcode/3840-find-x-value-of-array-ii/find-x-value-of-array-ii.java) |
-| 58 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/387-first-unique-character-in-a-string/first-unique-character-in-a-string.java) |
-| 59 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/412-fizz-buzz/fizz-buzz.java) |
-| 60 | [Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/414-third-maximum-number/third-maximum-number.java) |
-| 61 | [Count Commas in Range](https://leetcode.com/problems/count-commas-in-range/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/4245-count-commas-in-range/count-commas-in-range.java) |
-| 62 | [Count Commas in Range II](https://leetcode.com/problems/count-commas-in-range-ii/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/4248-count-commas-in-range-ii/count-commas-in-range-ii.java) |
-| 63 | [Smallest Stable Index II](https://leetcode.com/problems/smallest-stable-index-ii/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/4285-smallest-stable-index-ii/smallest-stable-index-ii.java) |
-| 64 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/448-find-all-numbers-disappeared-in-an-array/find-all-numbers-disappeared-in-an-array.java) |
-| 65 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/485-max-consecutive-ones/max-consecutive-ones.java) |
-| 66 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/507-perfect-number/perfect-number.java) |
-| 67 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/605-can-place-flowers/can-place-flowers.java) |
-| 68 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/643-maximum-average-subarray-i/maximum-average-subarray-i.java) |
-| 69 | [Plus One](https://leetcode.com/problems/plus-one/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/66-plus-one/plus-one.java) |
-| 70 | [Non-decreasing Array](https://leetcode.com/problems/non-decreasing-array/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/665-non-decreasing-array/non-decreasing-array.java) |
-| 71 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/678-valid-parenthesis-string/valid-parenthesis-string.java) |
-| 72 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/7-reverse-integer/reverse-integer.java) |
-| 73 | [Self Dividing Numbers](https://leetcode.com/problems/self-dividing-numbers/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/728-self-dividing-numbers/self-dividing-numbers.java) |
-| 74 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/742-to-lower-case/to-lower-case.java) |
-| 75 | [Largest Number At Least Twice of Others](https://leetcode.com/problems/largest-number-at-least-twice-of-others/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/748-largest-number-at-least-twice-of-others/largest-number-at-least-twice-of-others.c) |
-| 76 | [Image Overlap](https://leetcode.com/problems/image-overlap/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/864-image-overlap/image-overlap.java) |
-| 77 | [Rectangle Overlap](https://leetcode.com/problems/rectangle-overlap/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/866-rectangle-overlap/rectangle-overlap.java) |
-| 78 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/88-merge-sorted-array/merge-sorted-array.java) |
-| 79 | [Score of Parentheses](https://leetcode.com/problems/score-of-parentheses/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/886-score-of-parentheses/score-of-parentheses.java) |
-| 80 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/9-palindrome-number/palindrome-number.java) |
-| 81 | [Monotonic Array](https://leetcode.com/problems/monotonic-array/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/932-monotonic-array/monotonic-array.java) |
-| 82 | [Distinct Subsequences II](https://leetcode.com/problems/distinct-subsequences-ii/) | `LeetCode` | `Hard` | [LeetCode](Leetcode/977-distinct-subsequences-ii/distinct-subsequences-ii.java) |
-| 83 | [Valid Mountain Array](https://leetcode.com/problems/valid-mountain-array/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/978-valid-mountain-array/valid-mountain-array.java) |
-| 84 | [All Divisors of Number](https://www.geeksforgeeks.org/problems/all-divisors-of-a-number/1) | `GFG` | `Easy` | [GFG](Geeks%20For%20Geeks/All%20Divisors%20of%20Number/solution.java) |
-| 85 | [Digits in N that Divide it](https://www.geeksforgeeks.org/problems/count-digits-in-given-number-n-which-divide-n3331/1) | `GFG` | `Medium` | [GFG](Geeks%20For%20Geeks/Digits%20in%20N%20that%20Divide%20it/solution.java) |
-| 86 | [Leap Year](https://www.geeksforgeeks.org/problems/leap-year0943/1) | `GFG` | `Easy` | [GFG](Geeks%20For%20Geeks/Leap%20Year/solution.txt) |
-| 87 | [Mean or Average of Array](https://www.geeksforgeeks.org/problems/mean0021/1) | `GFG` | `Easy` | [GFG](Geeks%20For%20Geeks/Mean%20or%20Average%20of%20Array/solution.java) |
-| 88 | [Odd or Even](https://www.geeksforgeeks.org/problems/odd-or-even3618/1) | `GFG` | `Easy` | [GFG](Geeks%20For%20Geeks/Odd%20or%20Even/solution.txt) |
-| 89 | [Sum Of Digits](https://www.geeksforgeeks.org/problems/sum-of-digits1742/1) | `GFG` | `Easy` | [GFG](Geeks%20For%20Geeks/Sum%20Of%20Digits/solution.txt) |
-| 90 | [Sum of Natural Numbers](https://www.geeksforgeeks.org/problems/reverse-coding2452/1) | `GFG` | `Easy` | [GFG](Geeks%20For%20Geeks/Sum%20of%20Natural%20Numbers/solution.java) |
-| 91 | [Sum of Odd and Even](https://www.geeksforgeeks.org/problems/sum-of-odd-and-even-elements3033/1) | `GFG` | `Easy` | [GFG](Geeks%20For%20Geeks/Sum%20of%20Odd%20and%20Even/solution.java) |
-| 92 | [Swap Two Numbers](https://www.geeksforgeeks.org/problems/swap-the-numbers/1) | `GFG` | `Easy` | [GFG](Geeks%20For%20Geeks/Swap%20Two%20Numbers/solution.java) |
+| 12 | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/1528-kids-with-the-greatest-number-of-candies/kids-with-the-greatest-number-of-candies.java) |
+| 13 | [Find Two Non-overlapping Sub-arrays Each With Target Sum](https://leetcode.com/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum/find-two-non-overlapping-sub-arrays-each-with-target-sum.java) |
+| 14 | [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/1580-shuffle-the-array/shuffle-the-array.java) |
+| 15 | [The kth Factor of n](https://leetcode.com/problems/the-kth-factor-of-n/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/1585-the-kth-factor-of-n/the-kth-factor-of-n.java) |
+| 16 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/1603-running-sum-of-1d-array/running-sum-of-1d-array.java) |
+| 17 | [Count Odd Numbers in an Interval Range](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/1630-count-odd-numbers-in-an-interval-range/count-odd-numbers-in-an-interval-range.java) |
+| 18 | [Maximum Number of Non-Overlapping Substrings](https://leetcode.com/problems/maximum-number-of-non-overlapping-substrings/) | `LeetCode` | `Hard` | [LeetCode](Leetcode/1644-maximum-number-of-non-overlapping-substrings/maximum-number-of-non-overlapping-substrings.java) |
+| 19 | [Minimum Insertions to Balance a Parentheses String](https://leetcode.com/problems/minimum-insertions-to-balance-a-parentheses-string/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/1648-minimum-insertions-to-balance-a-parentheses-string/minimum-insertions-to-balance-a-parentheses-string.java) |
+| 20 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/167-two-sum-ii-input-array-is-sorted/two-sum-ii-input-array-is-sorted.java) |
+| 21 | [Number of Sets of K Non-Overlapping Line Segments](https://leetcode.com/problems/number-of-sets-of-k-non-overlapping-line-segments/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/1725-number-of-sets-of-k-non-overlapping-line-segments/number-of-sets-of-k-non-overlapping-line-segments.java) |
+| 22 | [Maximum Nesting Depth of the Parentheses](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/1737-maximum-nesting-depth-of-the-parentheses/maximum-nesting-depth-of-the-parentheses.java) |
+| 23 | [Minimum Operations to Reduce X to Zero](https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/1776-minimum-operations-to-reduce-x-to-zero/minimum-operations-to-reduce-x-to-zero.java) |
+| 24 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/1791-richest-customer-wealth/richest-customer-wealth.java) |
+| 25 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/189-rotate-array/rotate-array.java) |
+| 26 | [Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/2048-build-array-from-permutation/build-array-from-permutation.java) |
+| 27 | [Three Divisors](https://leetcode.com/problems/three-divisors/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/2083-three-divisors/three-divisors.java) |
+| 28 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/209-minimum-size-subarray-sum/minimum-size-subarray-sum.java) |
+| 29 | [Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/2137-final-value-of-variable-after-performing-operations/final-value-of-variable-after-performing-operations.java) |
+| 30 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/22-generate-parentheses/generate-parentheses.java) |
+| 31 | [Power of Two](https://leetcode.com/problems/power-of-two/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/231-power-of-two/power-of-two.c) |
+| 32 | [Count Nodes Equal to Average of Subtree](https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/2347-count-nodes-equal-to-average-of-subtree/count-nodes-equal-to-average-of-subtree.java) |
+| 33 | [Check if There Is a Valid Parentheses String Path](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/) | `LeetCode` | `Hard` | [LeetCode](Leetcode/2349-check-if-there-is-a-valid-parentheses-string-path/check-if-there-is-a-valid-parentheses-string-path.java) |
+| 34 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/2383-add-two-integers/add-two-integers.java) |
+| 35 | [Strictly Palindromic Number](https://leetcode.com/problems/strictly-palindromic-number/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/2481-strictly-palindromic-number/strictly-palindromic-number.java) |
+| 36 | [Add Digits](https://leetcode.com/problems/add-digits/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/258-add-digits/add-digits.java) |
+| 37 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/26-remove-duplicates-from-sorted-array/remove-duplicates-from-sorted-array.java) |
+| 38 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/2608-count-the-digits-that-divide-a-number/count-the-digits-that-divide-a-number.java) |
+| 39 | [Missing Number](https://leetcode.com/problems/missing-number/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/268-missing-number/missing-number.java) |
+| 40 | [Remove Element](https://leetcode.com/problems/remove-element/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/27-remove-element/remove-element.java) |
+| 41 | [Find the Maximum Achievable Number](https://leetcode.com/problems/find-the-maximum-achievable-number/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/2812-find-the-maximum-achievable-number/find-the-maximum-achievable-number.java) |
+| 42 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/283-move-zeroes/move-zeroes.java) |
+| 43 | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/29-divide-two-integers/divide-two-integers.java) |
+| 44 | [Word Pattern](https://leetcode.com/problems/word-pattern/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/290-word-pattern/word-pattern.java) |
+| 45 | [Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | `LeetCode` | `Hard` | [LeetCode](Leetcode/32-longest-valid-parentheses/longest-valid-parentheses.java) |
+| 46 | [Type of Triangle](https://leetcode.com/problems/type-of-triangle/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/3321-type-of-triangle/type-of-triangle.java) |
+| 47 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/34-find-first-and-last-position-of-element-in-sorted-array/find-first-and-last-position-of-element-in-sorted-array.java) |
+| 48 | [Reverse String](https://leetcode.com/problems/reverse-string/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/344-reverse-string/reverse-string.java) |
+| 49 | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/345-reverse-vowels-of-a-string/reverse-vowels-of-a-string.java) |
+| 50 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/349-intersection-of-two-arrays/intersection-of-two-arrays.java) |
+| 51 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/35-search-insert-position/search-insert-position.java) |
+| 52 | [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/350-intersection-of-two-arrays-ii/intersection-of-two-arrays-ii.java) |
+| 53 | [Maximum Score of Non-overlapping Intervals](https://leetcode.com/problems/maximum-score-of-non-overlapping-intervals/) | `LeetCode` | `Hard` | [LeetCode](Leetcode/3562-maximum-score-of-non-overlapping-intervals/maximum-score-of-non-overlapping-intervals.java) |
+| 54 | [Unique 3-Digit Even Numbers](https://leetcode.com/problems/unique-3-digit-even-numbers/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/3799-unique-3-digit-even-numbers/unique-3-digit-even-numbers.java) |
+| 55 | [Reverse Degree of a String](https://leetcode.com/problems/reverse-degree-of-a-string/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/3811-reverse-degree-of-a-string/reverse-degree-of-a-string.java) |
+| 56 | [Ransom Note](https://leetcode.com/problems/ransom-note/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/383-ransom-note/ransom-note.java) |
+| 57 | [Find X Value of Array I](https://leetcode.com/problems/find-x-value-of-array-i/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/3831-find-x-value-of-array-i/find-x-value-of-array-i.java) |
+| 58 | [Find X Value of Array II](https://leetcode.com/problems/find-x-value-of-array-ii/) | `LeetCode` | `Hard` | [LeetCode](Leetcode/3840-find-x-value-of-array-ii/find-x-value-of-array-ii.java) |
+| 59 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/387-first-unique-character-in-a-string/first-unique-character-in-a-string.java) |
+| 60 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/412-fizz-buzz/fizz-buzz.java) |
+| 61 | [Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/414-third-maximum-number/third-maximum-number.java) |
+| 62 | [Count Commas in Range](https://leetcode.com/problems/count-commas-in-range/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/4245-count-commas-in-range/count-commas-in-range.java) |
+| 63 | [Count Commas in Range II](https://leetcode.com/problems/count-commas-in-range-ii/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/4248-count-commas-in-range-ii/count-commas-in-range-ii.java) |
+| 64 | [Smallest Stable Index II](https://leetcode.com/problems/smallest-stable-index-ii/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/4285-smallest-stable-index-ii/smallest-stable-index-ii.java) |
+| 65 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/448-find-all-numbers-disappeared-in-an-array/find-all-numbers-disappeared-in-an-array.java) |
+| 66 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/485-max-consecutive-ones/max-consecutive-ones.java) |
+| 67 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/507-perfect-number/perfect-number.java) |
+| 68 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/605-can-place-flowers/can-place-flowers.java) |
+| 69 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/643-maximum-average-subarray-i/maximum-average-subarray-i.java) |
+| 70 | [Plus One](https://leetcode.com/problems/plus-one/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/66-plus-one/plus-one.java) |
+| 71 | [Non-decreasing Array](https://leetcode.com/problems/non-decreasing-array/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/665-non-decreasing-array/non-decreasing-array.java) |
+| 72 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/678-valid-parenthesis-string/valid-parenthesis-string.java) |
+| 73 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/7-reverse-integer/reverse-integer.java) |
+| 74 | [Self Dividing Numbers](https://leetcode.com/problems/self-dividing-numbers/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/728-self-dividing-numbers/self-dividing-numbers.java) |
+| 75 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/742-to-lower-case/to-lower-case.java) |
+| 76 | [Largest Number At Least Twice of Others](https://leetcode.com/problems/largest-number-at-least-twice-of-others/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/748-largest-number-at-least-twice-of-others/largest-number-at-least-twice-of-others.c) |
+| 77 | [Image Overlap](https://leetcode.com/problems/image-overlap/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/864-image-overlap/image-overlap.java) |
+| 78 | [Rectangle Overlap](https://leetcode.com/problems/rectangle-overlap/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/866-rectangle-overlap/rectangle-overlap.java) |
+| 79 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/88-merge-sorted-array/merge-sorted-array.java) |
+| 80 | [Score of Parentheses](https://leetcode.com/problems/score-of-parentheses/) | `LeetCode` | `Medium` | [LeetCode](Leetcode/886-score-of-parentheses/score-of-parentheses.java) |
+| 81 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/9-palindrome-number/palindrome-number.java) |
+| 82 | [Monotonic Array](https://leetcode.com/problems/monotonic-array/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/932-monotonic-array/monotonic-array.java) |
+| 83 | [Distinct Subsequences II](https://leetcode.com/problems/distinct-subsequences-ii/) | `LeetCode` | `Hard` | [LeetCode](Leetcode/977-distinct-subsequences-ii/distinct-subsequences-ii.java) |
+| 84 | [Valid Mountain Array](https://leetcode.com/problems/valid-mountain-array/) | `LeetCode` | `Easy` | [LeetCode](Leetcode/978-valid-mountain-array/valid-mountain-array.java) |
+| 85 | [All Divisors of Number](https://www.geeksforgeeks.org/problems/all-divisors-of-a-number/1) | `GFG` | `Easy` | [GFG](Geeks%20For%20Geeks/All%20Divisors%20of%20Number/solution.java) |
+| 86 | [Digits in N that Divide it](https://www.geeksforgeeks.org/problems/count-digits-in-given-number-n-which-divide-n3331/1) | `GFG` | `Medium` | [GFG](Geeks%20For%20Geeks/Digits%20in%20N%20that%20Divide%20it/solution.java) |
+| 87 | [Leap Year](https://www.geeksforgeeks.org/problems/leap-year0943/1) | `GFG` | `Easy` | [GFG](Geeks%20For%20Geeks/Leap%20Year/solution.txt) |
+| 88 | [Mean or Average of Array](https://www.geeksforgeeks.org/problems/mean0021/1) | `GFG` | `Easy` | [GFG](Geeks%20For%20Geeks/Mean%20or%20Average%20of%20Array/solution.java) |
+| 89 | [Odd or Even](https://www.geeksforgeeks.org/problems/odd-or-even3618/1) | `GFG` | `Easy` | [GFG](Geeks%20For%20Geeks/Odd%20or%20Even/solution.txt) |
+| 90 | [Sum Of Digits](https://www.geeksforgeeks.org/problems/sum-of-digits1742/1) | `GFG` | `Easy` | [GFG](Geeks%20For%20Geeks/Sum%20Of%20Digits/solution.txt) |
+| 91 | [Sum of Natural Numbers](https://www.geeksforgeeks.org/problems/reverse-coding2452/1) | `GFG` | `Easy` | [GFG](Geeks%20For%20Geeks/Sum%20of%20Natural%20Numbers/solution.java) |
+| 92 | [Sum of Odd and Even](https://www.geeksforgeeks.org/problems/sum-of-odd-and-even-elements3033/1) | `GFG` | `Easy` | [GFG](Geeks%20For%20Geeks/Sum%20of%20Odd%20and%20Even/solution.java) |
+| 93 | [Swap Two Numbers](https://www.geeksforgeeks.org/problems/swap-the-numbers/1) | `GFG` | `Easy` | [GFG](Geeks%20For%20Geeks/Swap%20Two%20Numbers/solution.java) |
 
 </details>
 
